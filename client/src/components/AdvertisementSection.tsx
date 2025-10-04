@@ -60,9 +60,9 @@ export default function AdvertisementSection({ onSubmit }: { onSubmit: (data: Fo
               당신의 서비스를 알리세요
             </h2>
             
-            <p className="text-lg text-muted-foreground">
-              구독 서비스에 관심 있는 타겟 고객에게 직접 도달하세요. 
-              스마트 구독 매니저와 함께 성장하는 파트너가 되어주세요.
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              구독 관리 앱에 광고를 넣고, 생활 속 절약 경험과 함께 브랜드를 노출하세요. 
+              실제 절약 데이터를 기반으로 높은 전환률을 보장합니다.
             </p>
             
             <div className="space-y-3">
@@ -76,7 +76,11 @@ export default function AdvertisementSection({ onSubmit }: { onSubmit: (data: Fo
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 rounded-full bg-primary"></div>
-                <span className="text-muted-foreground">높은 전환율과 참여도</span>
+                <span className="text-muted-foreground">실제 절약 데이터 기반 높은 전환률</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="w-2 h-2 rounded-full bg-primary"></div>
+                <span className="text-muted-foreground">생활 속 자연스러운 브랜드 노출</span>
               </div>
             </div>
           </div>
